@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHMX | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="sunny">
+
+
+    <div class="weather-background" id="weatherBackground">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="rain"></div>
+        <div class="stars"></div>
+    </div>
+
+    <main class="app-container">
+
+        <header class="header">
+            <a href="#" class="logo">AHMX Forecast<span>.</span> </a>
+            
+<div class="header-actions">
+
+    <button id="unitToggle" type="button">  °C / °F </button>  
+
+    <button id="locationButton" type="button"> My Location </button>
+
+
+</div>
+
+        </header>
+
+<section class="search-section">
+    <h1> Discover Your Weather </h1>
+    <p>
+        Real-time weather and Forecasts for your city.
+    </p>
+    <form id="searchForm" class="search-form">
+      <input type="text" id="cityInput" placeholder="Search a city, e.g. Lahore" aria-label="Enter city name" required>
+      <button type="submit" id="searchButton">search</button>
+
+    </form>
+<p id="statusMessage" role="status" aria-live="polite"></p>
+    
+</section>
+
+<section class="current-weather" id="currentWeather">
+
+    <div class="weather-location">
+        <p id="cityName">Search for a city</p>
+        <p id="currentDate">Your local forecast</p>
+
+    </div>
+
+    <div class="weather-main">
+        <div>
+            <p class="temperature">
+            <span id="temperature">--</span><span id="unit">°C</span></p>
+
+            <p id="weatherDescription">Weather Condition</p>
+            <p id="feelsLike"> Feels like: --° </p>
+
+        </div>
+<div class="weather-icon" id="weatherIcon" aria-hidden="true">
+     🌤️
+</div>
+
+    </div>
+</section>
+
+<section class="weather-details">
+    <h2> Today's Highlights </h2>
+
+    <div class="details-grid">
+        <article class="weather-card">
+        <h3> Humidity </h3>
+        <p> <span id="humidity">--</span><span>%</span></p>
+        </article>
+
+<article class="weather-card">
+    <h3> Wind Speed </h3>
+    <p> <span id="windSpeed">--</span><span>km/h</span></p>
+</article>
+
+<article class="weather-card">
+    <h3> UV Index </h3>
+    <p> <span id="uvIndex">--</span></p>
+</article>
+
+
+
+<article class="weather-card">
+    <h3> Visibility </h3>
+    <p> <span id="visibility">--</span> <span>km</span></p>
+</article>
+
+
+    </div>
+</section>
+
+
+<section class="forecast-section">
+    <h2> Hourly Forecast </h2>
+
+    <div class="hourly-forecast" id="hourlyForecast">
+        <p>Hourly forecast will appear here.</p>
+    </div>
+</section>
+
+
+<section class="forecast-section">
+    <h2> 7-Day Forecast </h2>
+    <div class="daily-forecast" id="dailyForecast">
+        <p>Daily Forecast will appear here.</p>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <p>AHMX — Weather, beautifully presented.</p>
+</footer>
+
+
+    </main>
+   
+
+
+</body>
+</html>
