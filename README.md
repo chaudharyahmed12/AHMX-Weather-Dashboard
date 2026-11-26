@@ -4,7 +4,7 @@ A simple and interactive weather dashboard built with **HTML, CSS, and JavaScrip
 
 ## 🌍 Live Demo
 
-🔗 **Live Website:** Add your Vercel deployment URL here.
+🔗 **Live Website:** https://ahmx-weather-dashboard.vercel.app/
 
 ## 📸 About The Project
 
