@@ -61,7 +61,7 @@ Follow these steps to run AHMX Weather Dashboard on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/chaudharyahmed12/AHMX-Weather-Dashboard
 ```
 
 ### 2. Open the Project Folder
